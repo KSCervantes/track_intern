@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "198841068284",
+    "project_id": "interntrack-f481f",
+    "storage_bucket": "interntrack-f481f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:198841068284:android:21516055337615dff98579",
+        "android_client_info": {
+          "package_name": "com.example.track_intern"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCRWHWoBwinoVONx6DXZYVvVceInHbf3PA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
